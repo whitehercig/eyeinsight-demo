@@ -1,0 +1,86 @@
+{
+  "version": "film-2026-12-ru-1.1.0",
+  "kind": "film",
+  "units": "percent-video",
+  "durationMs": 75000,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "face": {
+    "cx": 50,
+    "cy": 38,
+    "rx": 17.5,
+    "ry": 21
+  },
+  "actor": {
+    "cx": 50,
+    "cy": 52,
+    "rx": 17,
+    "ry": 40
+  },
+  "targets": [
+    {
+      "cx": 15,
+      "cy": 82,
+      "rx": 9,
+      "ry": 12
+    },
+    {
+      "cx": 85,
+      "cy": 82,
+      "rx": 9,
+      "ry": 12
+    }
+  ],
+  "gesturesMs": [
+    56967,
+    67300
+  ],
+  "targetGlowMs": [
+    58467,
+    68800
+  ],
+  "distractor": {
+    "cx": 85,
+    "cy": 20,
+    "rx": 7,
+    "ry": 11
+  },
+  "distractorWindowsMs": [
+    [
+      40000,
+      43000
+    ],
+    [
+      48000,
+      51000
+    ]
+  ],
+  "scenesMs": [
+    [
+      0,
+      30000
+    ],
+    [
+      30000,
+      55000
+    ],
+    [
+      55000,
+      75000
+    ]
+  ],
+  "swapSidesMs": 15000,
+  "language": "ru",
+  "takes": {
+    "scene2": "A001_12101746_C017.mov",
+    "scene3": "A001_12101812_C031.mov"
+  },
+  "scene1": {
+    "social": [
+      "pexels-8612633.mp4",
+      "pexels-8612631.mp4"
+    ],
+    "geometry": "generated"
+  }
+}

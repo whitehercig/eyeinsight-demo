@@ -1,0 +1,74 @@
+{
+  "version": "CHANGE-ME-film-1.0.0-ru",
+  "kind": "template",
+  "units": "percent-video",
+  "durationMs": 75000,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "face": {
+    "cx": 50,
+    "cy": 45,
+    "rx": 17.5,
+    "ry": 25
+  },
+  "actor": {
+    "cx": 50,
+    "cy": 45,
+    "rx": 18,
+    "ry": 28
+  },
+  "targets": [
+    {
+      "cx": 15,
+      "cy": 75,
+      "rx": 9,
+      "ry": 12
+    },
+    {
+      "cx": 85,
+      "cy": 75,
+      "rx": 9,
+      "ry": 12
+    }
+  ],
+  "gesturesMs": [
+    57000,
+    67000
+  ],
+  "targetGlowMs": [
+    58500,
+    68500
+  ],
+  "distractor": {
+    "cx": 85,
+    "cy": 20,
+    "rx": 7,
+    "ry": 11
+  },
+  "distractorWindowsMs": [
+    [
+      40000,
+      43000
+    ],
+    [
+      48000,
+      51000
+    ]
+  ],
+  "scenesMs": [
+    [
+      0,
+      30000
+    ],
+    [
+      30000,
+      55000
+    ],
+    [
+      55000,
+      75000
+    ]
+  ],
+  "swapSidesMs": 15000
+}
